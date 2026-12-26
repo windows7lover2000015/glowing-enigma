@@ -126,16 +126,13 @@ def extract_text(file):
 
 # --- NVIDIA NIM API HELPERS (OpenAI-compatible endpoint) ---
 NVIDIA_MODELS = {
-    "nvidia/llama-3.1-nemotron-ultra-253b-v1"
-    "nvidia/llama-3.3-nemotron-super-49b-v1.5"
-    "deepseek-ai/deepseek-r1"
-    "deepseek-ai/deepseek-v3.1"
-    "qwen/qwen3-235b-a22b"
-    "moonshotai/kimi-k2-instruct"
-    "meta/llama-4-maverick-17b-128e-instruct"
     "nvidia/nemotron-nano-9b-v2",
     "nvidia/llama-3.1-nemotron-70b-instruct",
     "meta/llama-3.1-8b-instruct",
+    "nemotron-3.5-super-vl-120b-a12b",
+    "nemotron-3.5-lightning-30b-a3b",
+    "nemotron-3-ultra-550b-a55b",
+    "step-5-preview",
 }
 
 def nvidia_chat(model, messages, stream=True):
@@ -179,14 +176,10 @@ MODEL_MAP = {
     "🟢 NVIDIA Nemotron Nano 9B": "nvidia/nemotron-nano-9b-v2",
     "🟢 NVIDIA Llama-3.1 Nemotron 70B": "nvidia/llama-3.1-nemotron-70b-instruct",
     "🟢 NVIDIA Llama-3.1 8B": "meta/llama-3.1-8b-instruct",
-    "🟢 NVIDIA Nemotron Ultra 253B": "nvidia/llama-3.1-nemotron-ultra-253b-v1",
-    "🟢 NVIDIA Nemotron Super 49B": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
-    "🟢 NVIDIA DeepSeek R1": "deepseek-ai/deepseek-r1",
-    "🟢 NVIDIA DeepSeek V3.1": "deepseek-ai/deepseek-v3.1",
-    "🟢 NVIDIA Qwen3 235B": "qwen/qwen3-235b-a22b",
-    "🟢 NVIDIA Kimi K2": "moonshotai/kimi-k2-instruct",
-    "🟢 NVIDIA GPT-OSS 120B": "openai/gpt-oss-120b",
-    "🟢 NVIDIA Llama 4 Maverick": "meta/llama-4-maverick-17b-128e-instruct",
+    "🟢 NVIDIA Nemotron Super VL 120B": "nemotron-3.5-super-vl-120b-a12b",
+    "🟢 NVIDIA Nemotron Lightning 30B": "nemotron-3.5-lightning-30b-a3b",
+    "🟢 NVIDIA Nemotron Ultra 550B": "nemotron-3-ultra-550b-a55b",
+    "🟢 StepFun Step 5 Preview": "step-5-preview",
 }
 
 LANGUAGES = {
